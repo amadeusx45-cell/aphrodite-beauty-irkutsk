@@ -39,9 +39,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {o
 .header-phone {font-size:14px;font-weight:650;color:var(--plum);white-space:nowrap}
 @media (max-width:1200px) {.header-phone {display:none}}
 .menu-toggle,.mobile-nav {display:none}
-.hero {height:clamp(420px,36.5vw,520px);position:relative;overflow:hidden;isolation:isolate;border-radius:30px;background:linear-gradient(115deg,#efdee3,#e6cbd4 55%,#d9aabd);box-shadow:0 12px 26px #5b35431a,inset 0 1px 0 #ffffffaa}
-.hero-photo {position:absolute;inset:0 0 0 54%;background:transparent;z-index:-2}
-.hero-photo::before {content:"";position:absolute;inset:0;background:url("assets/hero-blonde-cutout.png") center 30%/cover no-repeat;mask-image:linear-gradient(90deg,transparent,#000 9%)}
+.hero {height:clamp(420px,36.5vw,520px);position:relative;overflow:hidden;isolation:isolate;border-radius:30px;background:linear-gradient(115deg,#efdee3 0%,#e6cbd4 45%,#bd799a 100%);box-shadow:0 12px 26px #5b35431a,inset 0 1px 0 #ffffffaa}
+.hero-photo {position:absolute;inset:0 0 0 45%;background:transparent;z-index:-2}
+.hero-photo::before {content:"";position:absolute;inset:0;background:url("assets/hero-pink-studio.jpg") center center/cover no-repeat;mask-image:linear-gradient(90deg,transparent,#000 30%)}
 .hero-wash {display:none}
 .hero-lines {position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .hero-lines::before {content:"";position:absolute;width:650px;height:650px;left:-415px;bottom:-385px;border-radius:50%;background:repeating-radial-gradient(circle at center,transparent 0 20px,#a87e9135 21px 22px,transparent 23px 24px);mask-image:radial-gradient(circle,#000 45%,transparent 73%)}
@@ -186,9 +186,9 @@ dialog::backdrop {background:#2e1d2c78;backdrop-filter:blur(4px)}
   .menu-toggle span {width:18px;height:1.5px;background:var(--plum)}
   .mobile-nav:not([hidden]) {display:flex;position:absolute;left:14px;right:14px;top:64px;background:var(--white);padding:18px;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 25px #39233125;flex-direction:column;gap:14px}
   .hero {height:auto;min-height:530px;border-radius:23px;display:flex;flex-direction:column;justify-content:end}
-  .hero {background:linear-gradient(115deg,#efdee3,#e6cbd4 55%,#d9aabd)}
+  .hero {background:linear-gradient(150deg,#d49ab2,#efdee3 58%,#e6cbd4)}
   .hero-photo {inset:0 0 auto;height:235px;background:transparent}
-  .hero-photo::before {background-image:url("assets/hero-blonde-cutout.png");background-position:center top;background-size:auto 135%;mask-image:linear-gradient(0deg,transparent,#000 18%),linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}
+  .hero-photo::before {background-position:center center;background-size:cover;mask-image:linear-gradient(0deg,transparent,#000 20%)}
   .hero-content {width:100%;height:auto;padding:257px 23px 26px;justify-content:end}
   .hero-content h1 {font-size:clamp(36px,10vw,62px);margin:13px 0 11px}
   .hero-content p {font-size:15px}
