@@ -39,9 +39,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {o
 .header-phone {font-size:14px;font-weight:650;color:var(--plum);white-space:nowrap}
 @media (max-width:1200px) {.header-phone {display:none}}
 .menu-toggle,.mobile-nav {display:none}
-.hero {height:clamp(420px,36.5vw,520px);position:relative;overflow:hidden;isolation:isolate;border-radius:30px;background:linear-gradient(125deg,#efdee3,#e6cbd4);box-shadow:0 12px 26px #5b35431a,inset 0 1px 0 #ffffffaa}
-.hero-photo {position:absolute;inset:0 0 0 54%;background:#111;z-index:-2}
-.hero-photo::before {content:"";position:absolute;inset:0;background:url("assets/hero-blonde.jpg") center 30%/cover no-repeat}
+.hero {height:clamp(420px,36.5vw,520px);position:relative;overflow:hidden;isolation:isolate;border-radius:30px;background:linear-gradient(115deg,#efdee3,#e6cbd4 55%,#d9aabd);box-shadow:0 12px 26px #5b35431a,inset 0 1px 0 #ffffffaa}
+.hero-photo {position:absolute;inset:0 0 0 54%;background:transparent;z-index:-2}
+.hero-photo::before {content:"";position:absolute;inset:0;background:url("assets/hero-blonde-cutout.png") center 30%/cover no-repeat;mask-image:linear-gradient(90deg,transparent,#000 9%)}
 .hero-wash {display:none}
 .hero-lines {position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
 .hero-lines::before {content:"";position:absolute;width:650px;height:650px;left:-415px;bottom:-385px;border-radius:50%;background:repeating-radial-gradient(circle at center,transparent 0 20px,#a87e9135 21px 22px,transparent 23px 24px);mask-image:radial-gradient(circle,#000 45%,transparent 73%)}
